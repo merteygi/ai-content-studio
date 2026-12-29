@@ -1,0 +1,150 @@
+{
+  "015110": {
+    "id": 101,
+    "price": 130,
+    "rrp": 140,
+    "attributes": {
+      "brand": "adidas",
+      "main_category": "footwear",
+      "product_type": "football boots",
+      "color": "black",
+      "collection": "copa mundial",
+      "campaign": "classics",
+      "first_day_on_sale": "2020-11-02",
+      "last_day_on_sale": "2026-12-29",
+      "fit": "wide",
+      "subtype": "firm ground cleats",
+      "gender": "female,male",
+      "ground": "firm ground",
+      "purpose": "match,training",
+      "audience": "adults"
+    },
+    "titles": {
+      "nl": "adidas Copa Mundial",
+      "be": "adidas Copa Mundial",
+      "en": "adidas Copa Mundial",
+      "fr": "adidas Copa Mundial"
+    },
+    "source": "[Belangrijkste kenmerken:]\n- Voor stevig natuurgras\n- Brede pasvorm\n- Zwart met witte details\n- Voor trainingen en wedstrijden\n\nDe adidas Copa Mundial is een voetbalschoen voor volwassenen die op stevig natuurgras spelen. Van de eerste pass tijdens de warming-up tot de laatste minuten van de wedstrijd draag je hetzelfde vertrouwde model. De zwarte schoen heeft witte details.\n\n[Pasvorm]\nDe brede leest geeft de voorvoet ruimte. Trek de veters gelijkmatig aan en controleer bij het passen of de hiel goed op zijn plaats blijft."
+  },
+  "BOOT-01": {
+    "id": 1,
+    "attributes": {
+      "brand": "Vela",
+      "product_type": "Football boots",
+      "model": "Arc FG",
+      "color": "Blue",
+      "audience": "Adults",
+      "features": "Lace fastening",
+      "ground": "Natural grass",
+      "fit": "Regular",
+      "main_category": "Footwear",
+      "collection": "Arc",
+      "campaign": "Matchday",
+      "first_day_on_sale": "2026-03-12",
+      "last_day_on_sale": "2026-10-24",
+      "subtype": "Firm ground cleats",
+      "gender": "Unisex",
+      "purpose": "Training, matches"
+    },
+    "price": 89.95,
+    "titles": {
+      "nl": "Vela Arc FG voetbalschoenen",
+      "en": "Vela Arc FG football boots",
+      "fr": "Vela Chaussures de football Arc FG",
+      "be": "Vela Arc FG voetbalschoenen"
+    },
+    "source": "[Belangrijkste kenmerken:]\n- Voor natuurgras\n- Kleur : blauw\n- Vetersluiting\n\nDe Vela Arc FG voetbalschoenen zijn gemaakt voor trainingen en wedstrijden op stevig natuurgras. Met de veters stel je de schoenen af voordat je het veld op gaat.\n\n[Pasvorm]\nDe schoenen hebben een normale pasvorm en zijn bedoeld voor volwassenen.",
+    "rrp": 119.95
+  },
+  "BOOT-02": {
+    "id": 2,
+    "attributes": {
+      "brand": "Vela",
+      "product_type": "Football boots",
+      "model": "Arc FG",
+      "color": "Orange",
+      "audience": "Adults",
+      "features": "Lace fastening",
+      "ground": "Natural grass",
+      "fit": "Regular",
+      "main_category": "Footwear",
+      "collection": "Arc",
+      "campaign": "Matchday",
+      "first_day_on_sale": "2026-03-12",
+      "last_day_on_sale": "2026-10-24",
+      "subtype": "Firm ground cleats",
+      "gender": "Unisex",
+      "purpose": "Training, matches"
+    },
+    "price": 89.95,
+    "titles": {
+      "nl": "Vela Arc FG voetbalschoenen",
+      "en": "Vela Arc FG football boots",
+      "fr": "Vela Chaussures de football Arc FG",
+      "be": "Vela Arc FG voetbalschoenen"
+    },
+    "source": "[Belangrijkste kenmerken:]\n- Voor natuurgras\n- Kleur : oranje\n- Vetersluiting\n\nDe Vela Arc FG voetbalschoenen zijn gemaakt voor trainingen en wedstrijden op stevig natuurgras. Met de veters stel je de schoenen af voordat je het veld op gaat.\n\n[Pasvorm]\nDe schoenen hebben een normale pasvorm en zijn bedoeld voor volwassenen.",
+    "rrp": 119.95
+  },
+  "TOP-01": {
+    "id": 3,
+    "attributes": {
+      "brand": "Vela",
+      "product_type": "Jersey",
+      "model": "Line",
+      "color": "Blue",
+      "audience": "Adults",
+      "features": "Ronde hals"
+    },
+    "price": 29,
+    "titles": {
+      "nl": "Line shirt",
+      "en": "Line shirt",
+      "fr": "Maillot Line",
+      "be": "Line shirt"
+    },
+    "source": "Line shirt\n\n[Kenmerken]\n- Ronde hals\n- Kleur : blauw"
+  },
+  "BAG-01": {
+    "id": 4,
+    "attributes": {
+      "brand": "Vela",
+      "product_type": "Bag",
+      "model": "Field",
+      "color": "Blue",
+      "audience": "Adults",
+      "features": "Ritssluiting"
+    },
+    "price": 39,
+    "titles": {
+      "nl": "Field sporttas",
+      "en": "Field sports bag",
+      "be": "Field sporttas"
+    },
+    "source": "Field sporttas\n\n[Kenmerken]\n- Ritssluiting\n- Kleur : blauw"
+  },
+  "KIT-01": {
+    "id": 5,
+    "attributes": {
+      "brand": "Vela",
+      "product_type": "Kit",
+      "model": "Match",
+      "color": "Blue",
+      "audience": "Adults",
+      "features": "Line shirt en Field sporttas"
+    },
+    "price": 59,
+    "titles": {
+      "nl": "Match set",
+      "en": "Match kit",
+      "fr": "Ensemble Match",
+      "be": "Match set"
+    },
+    "source": "Match set\n\n[Kenmerken]\n- Line shirt en Field sporttas\n- Kleur : blauw",
+    "parts": [
+      "TOP-01",
+      "BAG-01"
+    ]
+  }
+}
