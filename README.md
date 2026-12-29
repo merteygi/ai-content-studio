@@ -1,10 +1,16 @@
 # AI Content Studio
 
-**Multilingual product copy for retail teams** · Python · Dash · OpenAI · SQLite
+**I built AI Content Studio to help retail editors write, adapt and review product descriptions for four storefronts from a single product record.**
 
-Enter a SKU to load the product card, check the attributes and market titles, then inspect the prompt before generating a single line of copy. I built this Dash application to give editors control over which product facts reach the model and which edits make it into the final export.
+A small correction can create a lot of work. If an editor changes a football boot’s description from “artificial grass” to “firm natural grass” in Dutch, the Belgian Dutch, English and French versions may still recommend the wrong playing surface. All three can read perfectly well.
 
-[Run locally](#run-locally) · [Workflow logic](#how-the-editor-chooses-a-workflow) · [Validation tests](tests/test_studio.py)
+I wanted editors to see exactly which versions needed another look. The dashboard tracks the Dutch source behind each translation. **When the source changes, it flags affected drafts in the editor and in the Excel export.** Editors can review the change before regenerating any copy.
+
+The same workflow handles new products and bulk uploads. It selects a writing template by product type, supplies the model with relevant catalogue facts and terminology, and checks for missing sections or bullet points. Editors make the final call on accuracy.
+
+[See all four drafts](docs/review.png) · [Walk through the Copa Mundial example](#walk-through-a-product) · [Run offline without an API key](#run-locally) · [Explore the tests](tests/test_studio.py)
+
+**Built with** Python · Dash · OpenAI · SQLite
 
 ## Walk through a product
 
